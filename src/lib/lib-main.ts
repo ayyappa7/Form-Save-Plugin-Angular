@@ -1,12 +1,10 @@
-import {BrowserModule} from '@angular/platform-browser';
 import {NgModule} from '@angular/core';
 import {SaveDirective} from './src';
 
+/** Kept for apps that import the NgModule; SaveDirective is also standalone. */
 @NgModule({
-    imports: [BrowserModule],
-    declarations: [SaveDirective],
+    imports: [SaveDirective],
     exports: [SaveDirective]
 })
 export class SaveModule {
 }
-
